@@ -8,3 +8,4 @@ Task 5: Create and Work on a Branch
 Task 6: Switch Back and Merge
 Task 7: Push to GitHub
 Task 8: Make 3 More Commits
+Task 9: Create Another Branch
